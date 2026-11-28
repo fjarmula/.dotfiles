@@ -25,5 +25,11 @@
       "space e": "workspace::ToggleLeftDock",
       "y": "workspace::CopyRelativePath"
     }
+  },
+  {
+    "context": "Editor && !menu",
+    "bindings": {
+      "shift-enter": "repl::Run"
+    }
   }
 ]
