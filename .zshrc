@@ -29,6 +29,12 @@ export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
 
 alias ls='ls -GFh'
 
+# Ghostty supplies both variables to its shells. Other terminals keep the
+# macOS default prompt and key bindings from /etc/zshrc.
+if [[ ${TERM_PROGRAM:-} != ghostty || -z ${GHOSTTY_RESOURCES_DIR:-} ]]; then
+    return
+fi
+
 
 # =========================
 # Core Tools Setup
