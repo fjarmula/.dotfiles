@@ -8,7 +8,7 @@
   {
     "context": "Editor && vim_mode == normal && !menu",
     "bindings": {
-      "space h": "vim::ClearSearchHighlights",
+      "space h": "buffer_search::Dismiss",
       "space f f": "file_finder::Toggle",
       "space f g": "pane::DeploySearch",
       "space f b": "tab_switcher::ToggleAll",
