@@ -1,0 +1,41 @@
+{
+  "theme": "Catppuccin Mocha",
+  "vim_mode": true,
+  "base_keymap": "Zed",
+  "disable_ai": true,
+  "relative_line_numbers": "enabled",
+  "buffer_font_family": "JetBrainsMono Nerd Font Mono",
+  "buffer_font_size": 14,
+  "ui_font_size": 14,
+  "cursor_blink": false,
+  "format_on_save": "off",
+  "scrollbar": {
+    "show": "auto"
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "vim": {
+    "use_system_clipboard": "always",
+    "toggle_relative_line_numbers": true
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": false
+    }
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true
+  },
+  "languages": {
+    "Markdown": {
+      "soft_wrap": "editor_width",
+      "remove_trailing_whitespace_on_save": false
+    },
+    "Python": {
+      "language_servers": ["pyright", "ruff"]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j k": "vim::NormalBefore"
+    }
+  },
+  {
+    "context": "Editor && vim_mode == normal && !menu",
+    "bindings": {
+      "space h": "vim::ClearSearchHighlights",
+      "space f f": "file_finder::Toggle",
+      "space f g": "pane::DeploySearch",
+      "space f b": "tab_switcher::ToggleAll",
+      "space e": "project_panel::ToggleFocus",
+      "space r": "editor::Format",
+      "space c a": "editor::ToggleCodeActions",
+      "space h p": "editor::ToggleSelectedDiffHunks",
+      "space m p": "markdown::OpenPreviewToTheSide"
+    }
+  },
+  {
+    "context": "ProjectPanel && not_editing",
+    "bindings": {
+      "space e": "workspace::ToggleLeftDock",
+      "y": "workspace::CopyRelativePath"
+    }
+  }
+]

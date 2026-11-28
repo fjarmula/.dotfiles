@@ -45,6 +45,7 @@ brew install \
 brew install --cask \
     ghostty \
     raycast \
+    zed \
     font-jetbrains-mono-nerd-font \
     nikitabobko/tap/aerospace
 
@@ -56,14 +57,14 @@ defaults write com.apple.symbolichotkeys AppleSymbolicHotKeys -dict-add 64 \
 # 4. Link configuration files
 echo "Creating symlinks..."
 
-# Ensure ~/.config directory exists
-mkdir -p ~/.config
+# Ensure ~/.config and ~/.config/zed directories exist
+mkdir -p ~/.config ~/.config/zed
 
 # Silence "Last login" message in terminal
 touch ~/.hushlogin
 
 # Delete default files/old links to avoid overwriting errors
-rm -f ~/.zshrc ~/.config/starship.toml ~/.ideavimrc
+rm -f ~/.zshrc ~/.config/starship.toml ~/.ideavimrc ~/.config/zed/settings.json ~/.config/zed/keymap.json
 rm -rf ~/.config/nvim ~/.config/bat ~/.config/ghostty ~/.config/aerospace
 
 # Create symlinks for configuration files
@@ -74,6 +75,8 @@ ln -sfn "$DOTFILES_DIR/.config/nvim" ~/.config/nvim
 ln -sfn "$DOTFILES_DIR/.config/bat" ~/.config/bat
 ln -sfn "$DOTFILES_DIR/.config/ghostty" ~/.config/ghostty
 ln -sfn "$DOTFILES_DIR/.config/aerospace" ~/.config/aerospace
+ln -sfn "$DOTFILES_DIR/.config/zed/settings.json" ~/.config/zed/settings.json
+ln -sfn "$DOTFILES_DIR/.config/zed/keymap.json" ~/.config/zed/keymap.json
 
 # 5. Restore Raycast hotkeys (encrypted import requires the export passphrase)
 bash "$DOTFILES_DIR/raycast/restore.sh"
