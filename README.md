@@ -46,6 +46,11 @@ Zed's Vim mode affects its editor, not its terminal.
 
 See [`cheatsheet.vim`](cheatsheet.vim) for Neovim shortcuts and terminal usage.
 
+Zed's `auto_install_extensions` setting records which extensions to install on
+a fresh setup. The extension files themselves remain in Zed's application data
+outside this repository. When adding or removing an extension, update its entry
+in `.config/zed/settings.json` to keep the list in sync.
+
 ## Window management
 
 AeroSpace provides seven persistent workspaces. New windows float; Raycast moves

@@ -4,6 +4,13 @@
     "dock": "left"
   },
   "theme": "Catppuccin Mocha",
+  "auto_install_extensions": {
+    "catppuccin": true,
+    "git-firefly": true,
+    "html": true,
+    "ruby": true,
+    "toml": true
+  },
   "vim_mode": true,
   "base_keymap": "Zed",
   "disable_ai": true,
